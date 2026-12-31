@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /free/dl/
+Disallow: /downloads/
+
+Sitemap: https://pendragonkids.com/sitemap.xml

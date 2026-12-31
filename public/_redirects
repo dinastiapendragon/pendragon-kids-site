@@ -1,0 +1,4 @@
+/downloads /free/ 302
+/downloads/* /free/ 302
+/subscribe /free/ 302
+/subscribe/ /free/ 302

@@ -1,0 +1,6 @@
+/free/dl/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: private, max-age=0, must-revalidate
+
+/downloads/*
+  X-Robots-Tag: noindex, nofollow
