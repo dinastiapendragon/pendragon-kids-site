@@ -27,6 +27,7 @@ h2{font-size:25px;color:var(--azul);margin-bottom:14px}
 h3{font-size:19px;color:var(--azul);margin-bottom:8px}
 p+p{margin-top:12px}
 .leve{color:var(--cinza);font-size:14.5px}
+.pt{color:var(--cinza);font-size:15px}
 
 .botao{display:inline-block;margin-top:18px;padding:15px 30px;border-radius:999px;
   background:var(--ouro);color:var(--azul);font-weight:800;text-decoration:none;
@@ -45,23 +46,16 @@ p+p{margin-top:12px}
 .duas{display:grid;gap:34px;grid-template-columns:1fr;align-items:start}
 @media(min-width:760px){.duas{grid-template-columns:1fr 1fr}}
 .moldura{border:2px solid var(--borda);border-radius:16px;background:#fff;padding:12px}
+.previa{position:relative}
+.previa figcaption{margin-top:10px;font-size:13.5px;color:var(--cinza);text-align:center}
 
 .aviso{margin-top:34px;border-left:4px solid var(--azul-claro);background:#fff;
   padding:14px 18px;border-radius:0 12px 12px 0;font-size:14.5px;color:var(--cinza)}
 
-.inscricao{margin-top:20px;border:2px solid var(--borda);border-radius:16px;
-  background:#fff;padding:20px}
-.inscricao label{display:block;font-weight:700;color:var(--azul);margin-bottom:8px}
-.inscricao-linha{display:flex;gap:12px;flex-wrap:wrap}
-.inscricao input[type=email]{flex:1 1 240px;min-width:0;padding:14px 16px;
-  border:2px solid var(--borda);border-radius:999px;font:inherit;color:var(--tinta);
-  background:var(--creme)}
-.inscricao input[type=email]:focus{outline:none;border-color:var(--azul-claro)}
-.inscricao button{margin-top:0;cursor:pointer;flex:0 0 auto}
-.inscricao .leve{margin-top:12px}
-.inscricao-recado{margin-top:12px;font-weight:700;color:var(--azul)}
-.inscricao--feita .inscricao-linha{display:none}
-.inscricao--feita .inscricao-recado{font-size:17px}
+.ml-caixa{margin-top:20px;border:2px solid var(--borda);border-radius:16px;
+  background:#fff;padding:12px 12px 8px}
+.ml-caixa .ml-embedded{min-height:120px}
+.privacidade-junto{margin-top:12px;font-size:14.5px}
 
 .tres{display:grid;gap:20px;grid-template-columns:1fr;margin-top:24px}
 @media(min-width:720px){.tres{grid-template-columns:repeat(3,1fr)}}
@@ -73,6 +67,12 @@ p+p{margin-top:12px}
 .episodio{border:2px solid var(--borda);border-radius:16px;background:#fff;padding:18px 20px;margin-top:16px}
 .episodio b{color:var(--azul);font-size:18px;display:block}
 .episodio span{font-size:13.5px;color:var(--cinza)}
+
+.politica h2{margin-top:34px}
+.politica h2:first-child{margin-top:0}
+.politica ul{margin:10px 0 0 1.2em}
+.politica li{margin-top:6px}
+.politica .bloco-pt{margin-top:56px;padding-top:28px;border-top:2px solid var(--borda)}
 
 footer{background:var(--azul);color:#cfd8ef;padding:30px 0;font-size:14px;margin-top:40px}
 footer a{color:var(--ouro);text-decoration:none}
